@@ -30,26 +30,10 @@ Textbook: Kurose & Ross, *Computer Networking: A Top-Down Approach*
   - Audio generator: [`tls_handshake/make_audio.py`](tls_handshake/make_audio.py)
   - Soundtrack: [`tls_handshake/tls_music.wav`](tls_handshake/tls_music.wav)
 
-## Legacy starter scripts
+## Render
 
-These earlier root-level drafts remain untouched:
-
-- [`network_security_threats.py`](network_security_threats.py)
-- [`tls_handshake.py`](tls_handshake.py)
-
-```bash
-manim -pql ch08_security/network_security_threats.py NetworkSecurity
-manim -pql ch08_security/tls_handshake.py TLSHandshake
-```
-
-Import shared icons/helpers with:
-
-```python
-from shared.network_components import *
-```
-
-The completed series scenes are standalone. Reproduce them from inside
-each subfolder as described in the root `README.md`.
+Reproduce completed animations with the standalone 9:16 workflow in the
+root [`README.md`](../README.md).
 
 Add a row to the table above and link the script here as each remaining
 concept gets animated.

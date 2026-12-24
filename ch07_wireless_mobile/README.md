@@ -24,20 +24,8 @@ terminology, including `DEFER`.
 
 ## Render
 
-Legacy shared-library scenes (when added) still run from the repo root:
-
-```bash
-manim -pql ch07_wireless_mobile/<script_name>.py <SceneName>
-```
-
-Import shared icons/helpers with:
-
-```python
-from shared.network_components import *
-```
-
-The completed `wifi_80211/` series scene is standalone. Reproduce it
-from inside that subfolder as described in the root `README.md`.
+Reproduce completed animations with the standalone 9:16 workflow in the
+root [`README.md`](../README.md).
 
 Add a row to the table above and link the script here as each remaining
 concept gets animated.
