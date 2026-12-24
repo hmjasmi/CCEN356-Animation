@@ -1,5 +1,7 @@
 # Chapter 9 — Multimedia Networking
 
+**Archived:** this outline is not part of the active course animations.
+
 Textbook: Kurose & Ross, *Computer Networking: A Top-Down Approach*
 
 ## Animations
@@ -14,7 +16,7 @@ Textbook: Kurose & Ross, *Computer Networking: A Top-Down Approach*
 ## Render
 
 Reproduce animations with the standalone 9:16 workflow in the root
-[`README.md`](../README.md).
+[`README.md`](../../README.md).
 
 Add a row to the table above and link the script here as each concept
 gets animated.
