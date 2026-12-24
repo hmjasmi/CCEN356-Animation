@@ -4,10 +4,10 @@ Textbook: Kurose & Ross, *Computer Networking: A Top-Down Approach*
 
 ## Animations
 
-| File | Textbook section | Status |
+| File / folder | Textbook section | Status |
 |---|---|---|
-| `network_security_threats.py` | §8.1 — What Is Network Security? (packet sniffing, IP spoofing, DoS/DDoS) | ✅ Done |
-| `tls_handshake.py` | §8.6 — Securing TCP Connections: TLS | ✅ Done |
+| [`network_security_threats/`](network_security_threats/) | §8.1 / Ch 1 §1.6 — What Is Network Security? ("Bad guys": packet sniffing, IP spoofing, DoS) | ✅ Done |
+| [`tls_handshake/`](tls_handshake/) | §8.6 — Securing TCP Connections: TLS | ✅ Done |
 | _(none yet)_ | §8.2 — Principles of Cryptography | ⬜ TODO |
 | _(none yet)_ | §8.3 — Message Integrity and Digital Signatures | ⬜ TODO |
 | _(none yet)_ | §8.4 — End-Point Authentication | ⬜ TODO |
@@ -16,26 +16,31 @@ Textbook: Kurose & Ross, *Computer Networking: A Top-Down Approach*
 | _(none yet)_ | §8.8 — Securing Wireless LANs | ⬜ TODO |
 | _(none yet)_ | §8.9 — Firewalls and Intrusion Detection | ⬜ TODO |
 
-## Render
+## Completed 9:16 animations
+
+- [`network_security_threats/`](network_security_threats/) covers §8.1
+  and Ch 1 §1.6 "Bad guys": packet sniffing, IP spoofing, and DoS.
+  - Video: [`network_security_threats/threats_recreation.mp4`](network_security_threats/threats_recreation.mp4)
+  - Scene: [`network_security_threats/threats_scene.py`](network_security_threats/threats_scene.py)
+  - Audio generator: [`network_security_threats/make_audio.py`](network_security_threats/make_audio.py)
+  - Soundtrack: [`network_security_threats/threats_music.wav`](network_security_threats/threats_music.wav)
+- [`tls_handshake/`](tls_handshake/) covers §8.6 TLS handshake.
+  - Video: [`tls_handshake/tls_recreation.mp4`](tls_handshake/tls_recreation.mp4)
+  - Scene: [`tls_handshake/tls_scene.py`](tls_handshake/tls_scene.py)
+  - Audio generator: [`tls_handshake/make_audio.py`](tls_handshake/make_audio.py)
+  - Soundtrack: [`tls_handshake/tls_music.wav`](tls_handshake/tls_music.wav)
+
+## Legacy starter scripts
+
+These earlier root-level drafts remain untouched:
+
+- [`network_security_threats.py`](network_security_threats.py)
+- [`tls_handshake.py`](tls_handshake.py)
 
 ```bash
 manim -pql ch08_security/network_security_threats.py NetworkSecurity
 manim -pql ch08_security/tls_handshake.py TLSHandshake
 ```
-
-## Notes
-
-- `network_security_threats.py` covers three "bad guys" scenarios in one
-  scene: a shared-medium sniffing attack (an eavesdropper copies traffic
-  never addressed to it), IP source-address spoofing, and a botnet
-  DoS/DDoS flood that drowns out legitimate traffic. Uses the shared
-  `Attacker` icon and `network_packet()` helper (labeled src/dst/payload
-  cells you can `Circumscribe()` individually).
-- `tls_handshake.py` was written fresh for this repo (no earlier draft
-  existed) — a simplified ClientHello → ServerHello+cert → key exchange
-  flow, with a padlock that closes once both sides derive the session
-  key, followed by encrypted application data. Includes a companion
-  `TLSDowngradeWarning` scene for a plain-HTTP side-by-side comparison.
 
 Import shared icons/helpers with:
 
@@ -43,5 +48,8 @@ Import shared icons/helpers with:
 from shared.network_components import *
 ```
 
-Add a row to the table above and link the script here as each concept
-gets animated.
+The completed series scenes are standalone. Reproduce them from inside
+each subfolder as described in the root `README.md`.
+
+Add a row to the table above and link the script here as each remaining
+concept gets animated.
