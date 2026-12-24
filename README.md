@@ -10,7 +10,8 @@ repo can grow alongside the course.
 ## Structure
 
 ```
-archive/legacy_v1/               superseded early drafts kept for reference
+archive/legacy_v1/               superseded early drafts
+archive/ch09_multimedia_networking/ archived Ch 9 outline
 ch01_intro/                      Ch 1 — Computer Networks and the Internet
 ch02_application_layer/          Ch 2 — Application Layer
 ch03_transport_layer/            Ch 3 — Transport Layer
@@ -19,7 +20,6 @@ ch05_network_layer_control_plane/ Ch 5 — Network Layer: Control Plane
 ch06_link_layer_lans/            Ch 6 — Link Layer and LANs
 ch07_wireless_mobile/            Ch 7 — Wireless and Mobile Networks
 ch08_security/                   Ch 8 — Security in Computer Networks
-ch09_multimedia_networking/      Ch 9 — Multimedia Networking
 ```
 
 Each chapter folder has its own `README.md` listing which textbook
