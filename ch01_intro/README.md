@@ -33,22 +33,6 @@ generator, and soundtrack:
 - §1.6 "Networks Under Attack" is covered by
   [`../ch08_security/network_security_threats/`](../ch08_security/network_security_threats/).
 
-## Legacy starter scripts
-
-These earlier root-level drafts remain untouched:
-
-- [`whats_a_protocol.py`](whats_a_protocol.py)
-- [`packet_delays.py`](packet_delays.py)
-- [`throughput_bottleneck.py`](throughput_bottleneck.py)
-- [`encapsulation.py`](encapsulation.py)
-
-```bash
-manim -pql ch01_intro/whats_a_protocol.py WhatsAProtocol
-manim -pql ch01_intro/packet_delays.py PacketDelays
-manim -pql ch01_intro/throughput_bottleneck.py Throughput
-manim -pql ch01_intro/encapsulation.py Encapsulation
-```
-
 ## Other §1.x topics not yet animated
 
 - §1.1 — What is the Internet? (network of networks overview)

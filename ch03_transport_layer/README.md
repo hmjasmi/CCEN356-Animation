@@ -27,23 +27,10 @@ Textbook: Kurose & Ross, *Computer Networking: A Top-Down Approach*
   - Audio generator: [`tcp_3way_handshake/make_audio.py`](tcp_3way_handshake/make_audio.py)
   - Soundtrack: [`tcp_3way_handshake/handshake_music.wav`](tcp_3way_handshake/handshake_music.wav)
 
-## Legacy starter script
+## Render
 
-[`tcp_handshake.py`](tcp_handshake.py) remains untouched as an earlier
-draft/idea (legacy style).
-
-```bash
-manim -pql ch03_transport_layer/tcp_handshake.py TCPHandshake
-```
-
-Import shared icons/helpers with:
-
-```python
-from shared.network_components import *
-```
-
-The completed series scenes are standalone. Reproduce them from inside
-each subfolder as described in the root `README.md`.
+Reproduce completed animations with the standalone 9:16 workflow in the
+root [`README.md`](../README.md).
 
 Add a row to the table above and link the script here as each remaining
 concept gets animated.

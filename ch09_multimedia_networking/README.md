@@ -13,15 +13,8 @@ Textbook: Kurose & Ross, *Computer Networking: A Top-Down Approach*
 
 ## Render
 
-```bash
-manim -pql ch09_multimedia_networking/<script_name>.py <SceneName>
-```
-
-Import shared icons/helpers with:
-
-```python
-from shared.network_components import *
-```
+Reproduce animations with the standalone 9:16 workflow in the root
+[`README.md`](../README.md).
 
 Add a row to the table above and link the script here as each concept
 gets animated.

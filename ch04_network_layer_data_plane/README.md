@@ -43,20 +43,8 @@ Textbook: Kurose & Ross, *Computer Networking: A Top-Down Approach*
 
 ## Render
 
-Legacy shared-library scenes (when added) still run from the repo root:
-
-```bash
-manim -pql ch04_network_layer_data_plane/<script_name>.py <SceneName>
-```
-
-Import shared icons/helpers with:
-
-```python
-from shared.network_components import *
-```
-
-The completed series scenes are standalone. Reproduce them from inside
-each subfolder as described in the root `README.md`.
+Reproduce completed animations with the standalone 9:16 workflow in the
+root [`README.md`](../README.md).
 
 Add a row to the table above and link the script here as each remaining
 concept gets animated.
